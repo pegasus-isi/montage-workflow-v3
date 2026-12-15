@@ -6,3 +6,12 @@ pegasus:
 dependencies:
   - "Montage 6.0"
   - "AstroPy 1.0"
+
+scripts:
+  generator: montage-workflow.py
+
+# pegasus-init run runs the workflow generator in this container, as it
+# needs the Montage tools and AstroPy
+container:
+  image: https://download.pegasus.isi.edu/containers/montage/montage-workflow-v3-20260810.sif
+  interpreter: python3.12
