@@ -32,7 +32,7 @@ looks like:
 
 ![DAX 1](docs/images/dax1.png?raw=true "DAX 1")
 
-## Plan and submit workflow using pegasus-init
+## Plan and Submit Workflow using pegasus-init
 
 If you are using Pegasus version `6.0` or higher, then a convenient way to run the the 
 montage workflow is using the `run` subcommand in pegasus-init
