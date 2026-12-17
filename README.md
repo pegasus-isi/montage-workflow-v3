@@ -32,6 +32,15 @@ looks like:
 
 ![DAX 1](docs/images/dax1.png?raw=true "DAX 1")
 
+## Plan and submit workflow using pegasus-init
+
+If you are using Pegasus version `6.0` or higher, then a convenient way to run the the 
+montage workflow is using the `run` subcommand in pegasus-init
+
+     $  pegasus-init run --plan-submit pegasus-isi/montage-workflow-v3 \
+      --center "56.7 24.0" --degrees 2.0 --band dss:DSS2B:blue --band dss:DSS2R:green --band dss:DSS2IR:red
+
+The above will run the montage workflow generator in the container described in `.pegasushub.yml`
 
 ## Examples
 
