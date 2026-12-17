@@ -15,3 +15,9 @@ scripts:
 container:
   image: https://download.pegasus.isi.edu/containers/montage/montage-workflow-v3-20260810.sif
   interpreter: python3.12
+
+# pegasus-init run --plan-submit plans and submits the workflow on the host,
+# as in example-dss.sh
+plan:
+  workflow: data/montage-workflow.yml
+  arguments: --dir work --output-site local --cluster horizontal
