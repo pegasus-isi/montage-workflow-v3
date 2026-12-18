@@ -82,10 +82,11 @@ def build_transformation_catalog(wf):
                                         container=container,
                                         is_stageable=False)
 
-        # resource requirements
+        # resource requirements - mViewer needs more memory to make
+        # the images
         transformation.add_pegasus_profiles(
                 cores = 1,
-                memory = "1 GB",
+                memory = "2 GB" if fname == 'mViewer' else "1 GB",
                 diskspace = "4 GB")
 
         # some transformations can be clustered for effiency
